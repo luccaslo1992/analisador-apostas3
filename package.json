@@ -2,9 +2,9 @@
   "name": "analisador-apostas-bet365",
   "version": "1.0.0",
   "description": "App automático de análise de apostas Bet365",
-  "main": "server-simples.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node server-simples.js"
+    "start": "node server.js"
   },
   "keywords": ["apostas", "bet365", "análise"],
   "author": "Lucas",
